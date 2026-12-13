@@ -1,0 +1,11 @@
+# INFORMATIONS VÉRIFIÉES SUR L'ENTREPRISE
+# Remplacez le contenu ci-dessous par vos vraies informations.
+# Les lignes qui commencent par # sont ignorées.
+# L'IA n'a le droit de citer que ce qui est écrit ici (prix, horaires, adresse...).
+
+Nom de la marque : (à compléter)
+Activité : (à compléter)
+Horaires : (à compléter)
+Adresse : (à compléter)
+Contact : (à compléter, par exemple « écrivez-nous en message privé »)
+Prix : ne jamais donner de prix ; inviter à nous écrire en message privé.
